@@ -5,14 +5,14 @@ My work focuses on enterprise AI agents, Microsoft Copilot Studio, Power Platfor
 
 I enjoy solving complex engineering challenges, exploring emerging technologies, and sharing what I learn along the way.
 
-##🔍 What I'm Working On
+## 🔍 What I'm Working On
 Enterprise AI agents and agentic workflows
 Microsoft Copilot Studio development and governance
 Power Platform architecture and automation
 AI agent testing, evaluation, and monitoring
 Secure and scalable enterprise AI solutions
 
-##🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 AI & Agents
 Microsoft Copilot Studio
 Claude and GitHub Copilot
@@ -29,7 +29,7 @@ Python, PowerShell, SQL
 GitHub, REST APIs, Custom Connectors
 Application Lifecycle Management (ALM)
 
-##📚 What You'll Find Here
+## 📚 What You'll Find Here
 I'm building a collection of practical resources around enterprise AI and Microsoft technologies.
 
 Topics include:
@@ -40,7 +40,7 @@ Power Platform engineering
 Agent testing and evaluation
 Enterprise automation patterns
 
-##🤝 Let's Connect
+## 🤝 Let's Connect
 I'm always interested in learning from other developers, exchanging ideas, and contributing to the Microsoft technical community.
 
 Connect with me on LinkedIn!
